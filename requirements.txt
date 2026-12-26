@@ -1,20 +1,12 @@
-fastapi
-uvicorn
-python-dotenv
-requests
-pydantic
-
-# Gemini (NEW SDK)
-google-genai
-python-multipart
-
-# PDF handling
-PyPDF2
-PyMuPDF
-
-# Google Cloud Vision OCR
-google-cloud-vision
-google-auth
-
-# PDF report generation
-reportlab
+fastapi==0.168.5
+google-auth==2.63.7
+google-cloud-vision==3.16.0
+google-genai==3.12.0
+pydantic==2.14.4
+pymupdf==2.3
+PyPDF2==3.0.1
+python-dotenv==1.2.5
+python-multipart==0.0.37
+reportlab==5.2.0
+requests==2.34.2
+uvicorn==0.58.0
