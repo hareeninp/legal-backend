@@ -3,7 +3,7 @@ google-auth==2.63.7
 google-cloud-vision==3.16.0
 google-genai==3.12.0
 pydantic==2.14.4
-pymupdf==2.3
+pymupdf==1.28.2
 PyPDF2==3.0.1
 python-dotenv==1.2.5
 python-multipart==0.0.37

@@ -1,3 +1,21 @@
 __pycache__/
 *.pyc
 .env
+
+.venv/
+.DS_Store
+
+.venv/
+.DS_Store
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+.pytest_cache/
